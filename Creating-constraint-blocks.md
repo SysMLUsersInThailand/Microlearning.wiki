@@ -6,7 +6,7 @@ We start with some of the reference figures that are a good starting point for P
 
 ![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1_ref1.png)
 
-PAR makes it possible for the modeler to model mathematical relationships among the blocks being designed, such as performance requirements. This become a common quantity analysis with SysML, where you can specify the language used to specify your mathematical constraints (uml:Constraint, uml:OpaqueExpression) and reuse it with your statistical computing .
+PAR makes it possible for the modeler to model mathematical relationships among the blocks being designed, such as performance requirements. This become a common quantity analysis with SysML, where you can specify the language used to specify your mathematical constraints (as expressed with uml:Constraint, uml:OpaqueExpression) and reuse it with your statistical computing .
 
 
 # Tasks
