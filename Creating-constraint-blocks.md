@@ -15,6 +15,22 @@ PAR makes it possible for the modeler to model mathematical relationships among 
 
 ![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1_createANewConstraintBlock.gif)
 
+## Creating a new unit and quantity kind
+
+TODO....
+
+## Creating blocks for the model example 
+
+TODO....
+
+## Creating constraint blocks for the model example 
+
+TODO....
+
+## Completing the model
+
+TODO....
+
 ### References
 
 - [1] Papyrus, https://www.eclipse.org/papyrus/
