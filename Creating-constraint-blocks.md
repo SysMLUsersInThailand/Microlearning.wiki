@@ -4,7 +4,7 @@ This microlearning consists of creating SysML constraint blocks with SysML 1.6 o
 
 We start with some of the reference figures that are a good starting point for PAR modeling practice. It demonstrates the application of units and quantity kinds. Our practice workflow will begin with a few blocks of a Vehicle System and the analysis of Vehicle Dynamics, where we can find more details in the SysML specification. A good set of references attached. 
 
-![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1_ref1.png)
+![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1/ref1.png)
 
 PAR makes it possible for the modeler to model mathematical relationships among the blocks being designed, such as performance requirements. This become a common quantity analysis with SysML, where you can specify the language used to specify your mathematical constraints (as expressed with uml:Constraint, uml:OpaqueExpression) and reuse it with your statistical computing .
 
@@ -13,11 +13,19 @@ PAR makes it possible for the modeler to model mathematical relationships among 
 
 ## Creating a new constraint block
 
-![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1_createANewConstraintBlock.gif)
+![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1/createANewConstraintBlock.gif)
 
 ## Creating a new value type, unit and quantity kind
 
-![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/createANewValueTypes_Unit_QuantityKind.gif)
+![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1/createANewValueTypes_Unit_QuantityKind.gif)
+
+# Recap 
+
+Good job! You've created the model elements from the context menu. The main elements in defining engineering constraints are constraint block, constraint spec, parameter, value type, unit and quantity type; in the next step, you will complete the value types for your parameters. PAR offers a semi-formal representation that is capable of statistical computing and expressiveness for your mathematical analysis. The parameters you have modeled will need to be associated with a block property.
+ 
+<img src="https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1/taskset1_done.png" width="300">
+
+
 
 ## Creating blocks for the model example 
 
