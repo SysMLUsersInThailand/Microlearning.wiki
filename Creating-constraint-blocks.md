@@ -4,7 +4,7 @@ This microlearning consists of creating SysML constraint blocks with SysML 1.6 o
 
 We start with some of the reference figures that are a good starting point for PAR modeling practice. It demonstrates the application of units and quantity kinds. Our practice workflow will begin with a few blocks of a Vehicle System and the analysis of Vehicle Dynamics, where we can find more details in the SysML specification. A good set of references attached. 
 
-Fig1. The reference that will be modeled with Papyrus 
+Fig1. The model reference that will be modeled with Papyrus  [1][2][3]
 
 ![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1/ref1.png)
 
@@ -79,8 +79,6 @@ The models that need to be created.  Try!
 
 ### References
 
-- [1] Papyrus, https://www.eclipse.org/papyrus/
-- [2] SysML 1.6 profile, https://marketplace.eclipse.org/content/papyrus-sysml-16
-- [3] Hamilton, M. and W. Hackler. “A Formal Universal Systems Semantics for SysML.” (2007), https://www.semanticscholar.org/paper/A-Formal-Universal-Systems-Semantics-for-SysML-Hamilton-Hackler/8a4651fa21553f3e9978f506288f91724cf90ce0
-- [4] Stumbling Block #3: Why do I need both bdds and ibds?, RICK STEINER'S BLOGA QUEST FOR SYSTEMS ENGINEERING EXCELLENCE http://blog.ricksteiner.net/?p=57
-- [5] System Analysis using SysML Parametrics: Model-Based Systems Engineering Center 2008-2011 Copyright © Georgia Tech. All Rights Reserved. MBSE 1 SysML Parametrics: Current Tools and Best Practices, Chris Paredis, https://openmodelica.org/images/docs/modprod2011-tutorial/modprod2011-tutorial4-Chris-Paredis-SysML-Parametrics.pdf
+- [1] Hamilton, M. and W. Hackler. “A Formal Universal Systems Semantics for SysML.” (2007), https://www.semanticscholar.org/paper/A-Formal-Universal-Systems-Semantics-for-SysML-Hamilton-Hackler/8a4651fa21553f3e9978f506288f91724cf90ce0
+- [2] Stumbling Block #3: Why do I need both bdds and ibds?, RICK STEINER'S BLOGA QUEST FOR SYSTEMS ENGINEERING EXCELLENCE http://blog.ricksteiner.net/?p=57
+- [3] System Analysis using SysML Parametrics: Model-Based Systems Engineering Center 2008-2011 Copyright © Georgia Tech. All Rights Reserved. MBSE 1 SysML Parametrics: Current Tools and Best Practices, Chris Paredis, https://openmodelica.org/images/docs/modprod2011-tutorial/modprod2011-tutorial4-Chris-Paredis-SysML-Parametrics.pdf
