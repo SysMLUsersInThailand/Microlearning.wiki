@@ -24,16 +24,16 @@ PAR makes it possible for the modeler to model mathematical relationships among 
 Good job! You've created the model elements from the context menu. The main elements in defining engineering constraints are constraint block, constraint spec, parameter, value type, unit and quantity type; in the next step, you will complete the value types for your parameters. PAR offers a semi-formal representation that is capable of statistical computing and expressiveness for your mathematical analysis. The parameters you have modeled will need to be associated with a block property.
  
 
-| Model            | Instance name  |
+| Type             | Instance name  |
 | ---------------- | -------------- |
-| Constraint Block | Law of motion  |
-| Constraint spec  | f = m * a      |
+| ConstraintBlock  | Law of motion  |
+| Constraint       | f = m * a      |
 | Parameter        | f              |
 | Parameter        | m              |
 | Parameter        | a              |
-| Value type       | N              |
+| ValueType        | N              |
 | Unit             | Newton         |
-| Quantity kind    | Force          |
+| QuantityKind     | Force          |
 
 
 ![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1/taskdone1.png)
@@ -44,14 +44,14 @@ The model user will need to know the detail of the parameter `a` (Acceleration) 
 
 The models that need to be created.  Try! 
 
-| Model            | Instance name          |
+| Type             | Instance name          |
 | ---------------- | ---------------------- |
-| Value type       | Kg                     |
+| ValueType        | Kg                     |
 | Unit             | Kilogram               |
-| Quantity kind    | Mass                   |
-| Value type       | m/sec^2                |
+| QuantityKind     | Mass                   |
+| ValueType        | m/sec^2                |
 | Unit             | MeterPerSecondSquared  |
-| Quantity kind    | Acceleration           |
+| QuantityKind     | Acceleration           |
 
 
 
