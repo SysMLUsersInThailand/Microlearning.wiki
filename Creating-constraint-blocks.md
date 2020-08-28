@@ -1,18 +1,19 @@
 # Creating constraint blocks - Part 1
 
+Fig1. The final PAR diagram we are going to do with this tutorial 
+
+![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1/par1.png)
+
 This microlearning consists of creating SysML constraint blocks with SysML 1.6 on Papyrus. You can find a number of SysML parametric diagram (PAR) tutorial videos on [[https://www.youtube.com/results?search_query=SysML+Parametric]] but PAR tutorials with the latest version of the Papyrus and SysML profile may not be updated. You can find more complete content on this site by the time you follow the videos on Youtube.
 
 We start with some of the reference figures that are a good starting point for PAR modeling practice. It demonstrates the application of units and quantity kinds. Our practice workflow will begin with a few blocks of a Vehicle System and the analysis of Vehicle Dynamics, where we can find more details in the SysML specification. A good set of references attached. 
 
-Fig1. The model reference that will be modeled with Papyrus  [1][2][3]
+Fig2. The model reference that will be modeled with Papyrus  [1][2][3]
 
 ![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1/ref1.png)
 
 PAR makes it possible for the modeler to model mathematical relationships among the blocks being designed, such as performance requirements. This become a common quantity analysis with SysML, where you can specify the language used to specify your mathematical constraints (as expressed with uml:Constraint, uml:OpaqueExpression) and reuse it with your statistical computing .
 
-Fig2. The final PAR diagram we are going to do with this tutorial 
-
-![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1/par1.png)
 
 # Help  
 
@@ -53,7 +54,7 @@ Good job! You've created the model elements from the context menu. The main elem
 
 ![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1/taskdone1.png)
 
-## Exercise 
+# Exercise 
 
 The model user will need to know the detail of the parameter `a` (Acceleration) and `m` (Mass). So you will have to complete the value type for the rest parameters. 
 
@@ -74,11 +75,18 @@ The models that need to be created.  Try!
 
 # Next 
 
+Drop us a message you have done the part 1.  
+
 [[Creating constant blocks part 2]]
 
 
-### References
+# References
 
 - [1] Hamilton, M. and W. Hackler. “A Formal Universal Systems Semantics for SysML.” (2007), https://www.semanticscholar.org/paper/A-Formal-Universal-Systems-Semantics-for-SysML-Hamilton-Hackler/8a4651fa21553f3e9978f506288f91724cf90ce0
 - [2] Stumbling Block #3: Why do I need both bdds and ibds?, RICK STEINER'S BLOGA QUEST FOR SYSTEMS ENGINEERING EXCELLENCE http://blog.ricksteiner.net/?p=57
 - [3] System Analysis using SysML Parametrics: Model-Based Systems Engineering Center 2008-2011 Copyright © Georgia Tech. All Rights Reserved. MBSE 1 SysML Parametrics: Current Tools and Best Practices, Chris Paredis, https://openmodelica.org/images/docs/modprod2011-tutorial/modprod2011-tutorial4-Chris-Paredis-SysML-Parametrics.pdf
+
+## Author
+
+Vorachet Jaroensawas
+vorachet@gmail.com
