@@ -1,4 +1,4 @@
-# Creating constraint blocks
+# Creating constraint blocks - Part 1
 
 This microlearning consists of creating SysML constraint blocks with SysML 1.6 on Papyrus. You can find a number of SysML parametric diagram (PAR) tutorial videos on [[https://www.youtube.com/results?search_query=SysML+Parametric]] but PAR tutorials with the latest version of the Papyrus and SysML profile may not be updated. You can find more complete content on this site by the time you follow the videos on Youtube.
 
@@ -23,21 +23,39 @@ PAR makes it possible for the modeler to model mathematical relationships among 
 
 Good job! You've created the model elements from the context menu. The main elements in defining engineering constraints are constraint block, constraint spec, parameter, value type, unit and quantity type; in the next step, you will complete the value types for your parameters. PAR offers a semi-formal representation that is capable of statistical computing and expressiveness for your mathematical analysis. The parameters you have modeled will need to be associated with a block property.
  
-<img src="https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1/taskset1_done.png" width="300">
+
+| Model            | Instance name  |
+| ---------------- | -------------- |
+| Constraint Block | Law of motion  |
+| Constraint spec  | f = m * a      |
+| Parameter        | f              |
+| Parameter        | m              |
+| Parameter        | a              |
+| Value type       | N              |
+| Unit             | Newton         |
+| Quantity kind    | Force          |
+
+
+![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1/taskdone1.png)
+
+## Exercise 
+
+The model user will need to know the detail of the parameter `a` (Acceleration) and `m` (Mass). So you will have to complete the value type for the rest parameters. 
+
+The models that need to be created.  Try! 
+
+| Model            | Instance name          |
+| ---------------- | ---------------------- |
+| Value type       | Kg                     |
+| Unit             | Kilogram               |
+| Quantity kind    | Mass                   |
+| Value type       | m/sec^2                |
+| Unit             | MeterPerSecondSquared  |
+| Quantity kind    | Acceleration           |
 
 
 
-## Creating blocks for the model example 
-
-TODO....
-
-## Creating constraint blocks for the model example 
-
-TODO....
-
-## Completing the model
-
-TODO....
+## Work in progress.... 
 
 ### References
 
