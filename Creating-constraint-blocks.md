@@ -80,7 +80,7 @@ The models that need to be created.  Try!
 
 # Next 
 
-[[Creating constant blocks part 2]]
+[[Creating constraint blocks part 2]]
 
 
 # References
