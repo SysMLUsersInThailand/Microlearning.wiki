@@ -1,9 +1,14 @@
 # Creating constraint blocks
 
-This microlearning consists of creating SysML constraint blocks with SysML 1.6 on Papyrus. You can find a number of SysML parametric diagram (PAR) tutorial videos on https:/www.youtube.com/results? Search query = SysML+Parametric but PAR tutorials with the latest version of the Papyrus and SysML profile may not be updated. You can find more complete content on this site by the time you follow the videos of Youtube.
+This microlearning consists of creating SysML constraint blocks with SysML 1.6 on Papyrus. You can find a number of SysML parametric diagram (PAR) tutorial videos on [[https://www.youtube.com/results?search_query=SysML+Parametric]] but PAR tutorials with the latest version of the Papyrus and SysML profile may not be updated. You can find more complete content on this site by the time you follow the videos of Youtube.
+
+We start with some of the reference figures that are a good starting point for PAR modeling practice. It demonstrates the application of units and quantity kinds. Our practice workflow will begin with a few blocks of a Vehicle System and the analysis of Vehicle Dynamics, where we can find more details in the SysML specification. A good set of references attached. 
+
 ![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1_ref1.png)
 
-### Software and figures
+PAR makes it possible for the modeler to model mathematical relationships among the blocks being designed, such as performance requirements. This become a common quantity analysis with SysML, where you can specify the language used to specify your mathematical constraints and reuse it with your statistical computing.
+
+### References
 
 - [1] Papyrus, https://www.eclipse.org/papyrus/
 - [2] SysML 1.6 profile, https://marketplace.eclipse.org/content/papyrus-sysml-16
