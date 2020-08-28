@@ -85,7 +85,7 @@ The models that need to be created.  Try!
 
 # References
 
-The pictures used by this tutorial possibly created by a party who participated in the creation of SysML specification.  Drop you the list of my references here. 
+Pictures used in this tutorial may have been created by a party that participated in the creation of the SysML specification. Drop the list of my references here.
 
 - [1] Hamilton, M. and W. Hackler. “A Formal Universal Systems Semantics for SysML.” (2007), https://www.semanticscholar.org/paper/A-Formal-Universal-Systems-Semantics-for-SysML-Hamilton-Hackler/8a4651fa21553f3e9978f506288f91724cf90ce0
 - [2] Stumbling Block #3: Why do I need both bdds and ibds?, RICK STEINER'S BLOGA QUEST FOR SYSTEMS ENGINEERING EXCELLENCE http://blog.ricksteiner.net/?p=57
