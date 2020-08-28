@@ -72,6 +72,7 @@ The models that need to be created.  Try!
 
 ![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1/taskdone1_exercise_check.png)
 
+# Next 
 
 [[Creating constant blocks part 2]]
 
