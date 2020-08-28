@@ -15,9 +15,9 @@ PAR makes it possible for the modeler to model mathematical relationships among 
 
 ![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1_createANewConstraintBlock.gif)
 
-## Creating a new unit and quantity kind
+## Creating a new value type, unit and quantity kind
 
-TODO....
+![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/createANewValueTypes_Unit_QuantityKind.gif)
 
 ## Creating blocks for the model example 
 
