@@ -4,12 +4,27 @@ This microlearning consists of creating SysML constraint blocks with SysML 1.6 o
 
 We start with some of the reference figures that are a good starting point for PAR modeling practice. It demonstrates the application of units and quantity kinds. Our practice workflow will begin with a few blocks of a Vehicle System and the analysis of Vehicle Dynamics, where we can find more details in the SysML specification. A good set of references attached. 
 
+Fig1. The reference that will be modeled with Papyrus 
+
 ![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1/ref1.png)
 
 PAR makes it possible for the modeler to model mathematical relationships among the blocks being designed, such as performance requirements. This become a common quantity analysis with SysML, where you can specify the language used to specify your mathematical constraints (as expressed with uml:Constraint, uml:OpaqueExpression) and reuse it with your statistical computing .
 
+Fig2. The final PAR diagram we are going to do with this tutorial 
 
-# Tasks
+![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1/par1.png)
+
+# Help  
+
+If you are a Papyrus novice and don't have Papyrus software on your computer. The simplest way to get a copy of Eclipse with Papyrus, is to download the latest Released RCP from https://www.eclipse.org/papyrus/download.html. Note that you will need a Java Runtime 
+
+In order to install SysML 1.6 (v1.0.0) profile that is not included with a clean installation of Papyrus, follow this step
+
+- Menu Help -> Install New Software 
+- Paste this URL https://download.eclipse.org/modeling/mdt/papyrus/components/sysml16/2019-06/1.0.0_papyrus-sysml16-master_19/ into the textbox and click Add button 
+
+
+# Microlearning Tasks
 
 ## Creating a new constraint block
 
@@ -53,9 +68,13 @@ The models that need to be created.  Try!
 | Unit             | MeterPerSecondSquared  |
 | QuantityKind     | Acceleration           |
 
+**The new models resulting from the exercise**
+
+![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1/taskdone1_exercise_check.png)
 
 
-## Work in progress.... 
+[[Creating constant blocks part 2]]
+
 
 ### References
 
