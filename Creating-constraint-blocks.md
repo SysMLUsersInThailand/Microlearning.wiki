@@ -1,7 +1,5 @@
 # Creating constraint blocks
 
-Vorachet Jaroensawas
-
 This microlearning consists of creating SysML constraint blocks with SysML 1.6 on Papyrus. You can find a number of SysML parametric diagram (PAR) tutorial videos on https:/www.youtube.com/results? Search query = SysML+Parametric but PAR tutorials with the latest version of the Papyrus and SysML profile may not be updated. You can find more complete content on this site by the time you follow the videos of Youtube.
 ![](https://github.com/SysMLUsersInThailand/Microlearning/blob/master/Images/cb1_ref1.png)
 
